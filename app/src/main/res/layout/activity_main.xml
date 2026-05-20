@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0B0F1A"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <TextView
+        android:text="SafeMed AI"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnCheck"
+        android:text="Check Medicine"
+        android:backgroundTint="#7B6EF6"
+        android:textColor="#FFFFFF"
+        android:padding="14dp"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/resultText"
+        android:text="Result will appear here"
+        android:textColor="#CCCCCC"
+        android:textSize="16sp"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/btnGallery"
+        android:text="Choose from Gallery"
+        android:backgroundTint="#7B6EF6"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="20dp"
+        android:padding="14dp"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

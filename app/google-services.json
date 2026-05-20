@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "446381334142",
+    "project_id": "safemedai",
+    "storage_bucket": "safemedai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:446381334142:android:f29bb3651cbb087d22422f",
+        "android_client_info": {
+          "package_name": "com.example.safemedapp2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4OS23wKebIr8yk65eBuI8UTaQJgs3o3s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
